@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <p>CayoBeach</p>
+      <nav>
+        <li>Home</li>
+        <li>Habitaciones</li>
+        <li>Servicios</li>
+        <li>Sobre nosotros</li>
+        <li>Contacto</li>
+        <form action="/search" method="get">
+          <input type="text" />
+          <button type="submit">
+            <img src="./assets/icons/magnifier.svg" alt="magnifier" />
+          </button>
+        </form>
+        <select name="language" id="language">
+          <option value="Spanish">Español</option>
+          <option value="English">Ingles</option>
+          <option value="Persian">Persian</option>
+          <img
+            src="assets/icons/down-arrow-regular.svg"
+            alt="down-arrow-regular"
+          />
+        </select>
+      </nav>
+    </header>
+    <main class="home-page">
+      <section class="hero-section">
+        <img src="./assets/image/hero sectioh (1).jpg" alt="hero-section" />
+        <p>"vive una experiencia unica en nuestras events multitudinarious"</p>
+      </section>
+      <section class="booking-strips">
+        <div class="container">
+          <form class="booking-form">
+            <div class="booking-form-items">
+              <div class="checkin">
+                <div class="checkin-icon">
+                  <img src="./assets/icons/date.svg" alt="date-icon" />
+                </div>
+                <div class="checin-content">
+                  <label for="checkin-date">Fecha entrada</label>
+                  <input type="date" id="checkin-date" />
+                </div>
+              </div>
+
+              <div class="checkout">
+                <div class="checkout-icon">
+                  <img src="./assets/icons/date.svg" alt="date-icon" />
+                </div>
+                <div class="checout-content">
+                  <label for="checkout-date">Fecha salida</label>
+                  <input type="date" id="checkin-date" />
+                </div>
+              </div>
+              <div class="user">
+                <div class="user-icon">
+                  <img src="./assets/icons/users.svg" alt="user-icon" />
+                </div>
+                <div class="user">
+                  <label for="guests">Cuartos para</label>
+                  <input type="number" id="guests" min="1" max="50" />
+                </div>
+              </div>
+            </div>
+            <button>
+              <img src="./assets/icons/magnifier.svg" alt="magnifier" />
+              <p>Reserva ahora</p>
+            </button>
+          </form>
+        </div>
+      </section>
+      <section class="event-section">
+        <h2>iDisfruta con nosotras!</h2>
+        <h3>Realizamos todo tipo de eventos</h3>
+        <article class="Tomorroland-beach">
+          <div>
+            <img
+              src="./assets/image/tommorowland beach.png"
+              alt="tommorowland-beach-image"
+            />
+          </div>
+          <div>
+            <h3>en Playa Noreste</h3>
+            <h4>Tomorroland Beach</h4>
+            <p>
+              Breve descripcion del evento que puede ocupara hasta 3 lineas de
+              texto.
+            </p>
+            <div>
+              <img src="./assets/icons/date.svg" alt="date-icon" />
+              <span>10 Jun 2024 .</span><span>por 3 dias</span>
+            </div>
+            <button>Me interesa</button>
+          </div>
+        </article>
+        <article class="World-Tropical">
+          <div>
+            <h3>en Playa Sur</h3>
+            <h4>World Tropical</h4>
+            <p>
+              Breve descripcion del evento que puede ocupara hasta 3 lineas de
+              texto.
+            </p>
+            <div>
+              <img src="./assets/icons/date.svg" alt="date-icon" />
+              <span>10 Sep 2024 .</span><span>por 1 semana</span>
+            </div>
+            <button>Me interesa</button>
+          </div>
+          <div>
+            <img
+              src="./assets/image/world tropical.png"
+              alt="World-Tropical-image"
+            />
+          </div>
+        </article>
+      </section>
+      <section class="CTA">
+        <img src="./assets/image/pool banner.jpg" alt="pool-image" />
+        <h2>Una super experiencia para contar</h2>
+        <button>Reservar ahora</button>
+      </section>
+      <section class="rooms-section">
+        <h2></h2>
+        <h3></h3>
+        <button>
+          <img src="./assets/icons/left-arrow.svg" alt="left-arrow-icon" />
+          </button>
+            <article class="brown-room">
+                <div>
+                    <div>
+                        <img src="./assets/icons/favorite-solid.svg" alt="star-icon">
+                    <span>4.8</span>
+                    </div>
+                    <img src="./assets/image/brown room.png" alt="brown-room-image">
+                </div>
+                <div>
+                    <p>Wilderness Club at Big Ceddar</p>
+                    <p>2 banos</p>
+                    <span>$816</span>
+                    <span>/3 night</span>
+                </div>
+            </article>
+            <article class="blue-room">
+                <div>
+                    <div>
+                        <img src="./assets/icons/favorite-solid.svg" alt="star-icon">
+                    <span>4.8</span>
+                    </div>
+                    <img src="./assets/image/blue room.png" alt="blue-room-image">
+                </div>
+                <div>
+                    <p>Wilderness Club at Big Ceddar</p>
+                    <p>1 Bano con jacujacuzzi</p>
+                    <span>$2016</span>
+                    <span>/6 night</span>
+                </div>
+            </article>
+            <article class="gray-room">
+                <div>
+                    <div>
+                        <img src="./assets/icons/favorite-solid.svg" alt="star-icon">
+                    <span>4.5</span>
+                    </div>
+                    <img src="./assets/image/gray room.png" alt="gray-room-image">
+                </div>
+                <div>
+                    <p>Wilderness Club at Big Ceddar</p>
+                    <p>Habitacion matrimonial</p>
+                    <span>$1024</span>
+                    <span>/8 night</span>
+                </div>
+            </article>
+          <button>
+              <img src="./assets/icons/right-arrow.svg" alt=right-arrow-icon" />
+          </button>
+        
+      </section>
+    </main>
+    <footer>
+        <div>
+            <div>
+                <p>CayoBeach</p>
+                <p>Descricion del hotel. Detalles que los hagan especial</p>
+            </div>
+            <div>
+                &copy; Logo Hotel 2023. Derechos reservados
+            </div>
+        </div>
+        <div>
+            <div>
+                <div>
+                    <p>Habitaciones</p>
+                    <p>Servicios</p>
+                    <p>Eventos</p>
+                </div>
+                <div>
+                    <p>Habitaciones</p>
+                    <p>Servicios</p>
+                    <p>Eventos</p>
+                </div>
+                <div>
+                    <p>Habitaciones</p>
+                    <p>Servicios</p>
+                    <p>Eventos</p>
+                </div>
+              
+            </div>
+            <div>
+                <div><p>Encuentranos en:</p></div>
+                <div>
+                    <img src="./assets/icons/facebook.svg" alt="facebook-icon">
+                    <img src="./assets/icons/instagram.svg" alt="instagram-icon">
+                    <img src="./assets/icons/twitter.svg" alt="twitter-icon">
+                </div>
+            </div>
+        </div>
+    </footer>
+  </body>
+</html>
