@@ -16,35 +16,59 @@
     <title>Cayobeach</title>
   </head>
   <body>
-    <header>
-      <p>CayoBeach</p>
-      <nav>
-        <li>Home</li>
-        <li>Habitaciones</li>
-        <li>Servicios</li>
-        <li>Sobre nosotros</li>
-        <li>Contacto</li>
-        <form action="/search" method="get">
+    <header>  
+     <section class="hero-section" class="relative h-[840px] w-full max-w-[1920px] mx-auto overflow-hidden">
+        <img class="absolute inset-0 h-full w-full object-cover" src="./assets/image/hero sectioh (1).jpg" alt="hero-section" />
+      <div class="relative z-20">
+      <nav class="flex  py-16 text-white"> 
+         <p class=" text-3xl font-bold tracking-wide ml-0">CayoBeach</p>
+        <ul class=" ml-50 hidden items-center gap-8 text-[18px] md:flex ">
+        <li><a class="hover:text-white/80" href="#">Home</a></li>
+        <li><a class="hover:text-white/80" href="#">Habitaciones</a></li>
+        <li><a class="hover:text-white/80" href="#">Servicios</a></li>
+        <li><a class="hover:text-white/80" href="#">Sobre nosotros</a></li>
+        <li><a class="hover:text-white/80" href="#">Contacto</a></li>
+      </ul>
+        <form action="/search" method="get " class="ml-5">
           <input type="text" />
           <button type="submit">
             <img src="./assets/icons/magnifier.svg" alt="magnifier" />
           </button>
         </form>
-        <select name="language" id="language">
-          <option value="Spanish">Español</option>
-          <option value="English">Ingles</option>
-          <img
-            src="assets/icons/down-arrow-regular.svg"
-            alt="down-arrow-regular"
-          />
-        </select>
-      </nav>
+        <div class="relative inline-block">
+  <select
+    name="language"
+    id="language"
+    class="ml-10 text-[18px] rounded-lg bg-transparent text-white appearance-none pr-8"
+  >
+    <option class="text-black" value="Spanish">Español</option>
+    <option class="text-black" value="English">Ingles</option>
+  </select>
+
+  <img
+    src="assets/icons/down-arrow-regular.svg"
+    alt="arrow"
+    class="absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none"
+  />
+</div>
+      </nav> 
+    </div>
+    <div class="relative z-10 mx-auto max-w-[1200px] px-6">
+      <div class="pt-24 md:pt-28">
+        <h1
+          class="max-w-[760px] text-4xl font-semibold leading-tight text-white md:text-6xl"
+          style="text-shadow: 0 4px 12px rgba(0,0,0,0.5);"
+        >
+          "Vive una experiencia <br />
+          unica en nuestros eventos <br />
+          multitudinarios"
+        </h1>
+      </div>
+    </div>
+    </section>
     </header>
     <main class="home-page">
-      <section class="hero-section">
-        <img src="./assets/image/hero sectioh (1).jpg" alt="hero-section" />
-        <p>"vive una experiencia unica en nuestras events multitudinarious"</p>
-      </section>
+   
       <section class="booking-strips">
         <div class="container">
           <form class="booking-form">
